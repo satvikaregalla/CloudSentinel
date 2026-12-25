@@ -1,0 +1,12 @@
+{
+ "notify_min_score": 70,
+ "severity": {"Critical": 90, "High": 70, "Medium": 40, "Low": 1},
+ "repeat": {"threshold": 3, "window_minutes": 10, "score": 75},
+ "scores": {"failed_login": 30, "root": 75, "trail": 90, "iam": 70, "network": 60, "sensitive": 65},
+ "events": {
+  "trail": ["StopLogging","DeleteTrail","UpdateTrail","PutEventSelectors"],
+  "iam": ["AttachUserPolicy","AttachRolePolicy","AttachGroupPolicy","DetachUserPolicy","DetachRolePolicy","PutUserPolicy","PutRolePolicy","PutGroupPolicy","DeleteUserPolicy","DeleteRolePolicy","CreatePolicyVersion","SetDefaultPolicyVersion","UpdateAssumeRolePolicy","CreateAccessKey","CreateLoginProfile","UpdateLoginProfile","AddUserToGroup"],
+  "network": ["AuthorizeSecurityGroupIngress","AuthorizeSecurityGroupEgress","RevokeSecurityGroupIngress","RevokeSecurityGroupEgress","ModifySecurityGroupRules","CreateSecurityGroup","DeleteSecurityGroup"],
+  "sensitive": ["PutBucketPolicy","DeleteBucketPolicy","PutBucketAcl","ScheduleKeyDeletion","DisableKey","DeactivateMFADevice","DeleteFlowLogs"]
+ }
+}
